@@ -1,0 +1,274 @@
+[
+  {
+    "id": "villager",
+    "name": "村民",
+    "camp": "好人",
+    "category": "村民",
+    "description": "无特殊技能，白天参与讨论与投票。",
+    "implemented": true,
+    "tags": [
+      "基础",
+      "被动"
+    ]
+  },
+  {
+    "id": "werewolf",
+    "name": "狼人",
+    "camp": "狼人",
+    "category": "狼人",
+    "description": "夜晚与同伴合议猎杀好人。",
+    "implemented": true,
+    "tags": [
+      "基础",
+      "夜晚行动"
+    ],
+    "wolfPack": {
+      "canSeeWolfChat": true
+    }
+  },
+  {
+    "id": "seer",
+    "name": "预言家",
+    "camp": "好人",
+    "category": "神职",
+    "description": "夜晚查验一名玩家阵营。",
+    "implemented": true,
+    "tags": [
+      "夜晚行动",
+      "情报"
+    ]
+  },
+  {
+    "id": "witch",
+    "name": "女巫",
+    "camp": "好人",
+    "category": "神职",
+    "description": "拥有一瓶解药和一瓶毒药。",
+    "implemented": true,
+    "tags": [
+      "夜晚行动",
+      "救人",
+      "毒杀"
+    ]
+  },
+  {
+    "id": "guard",
+    "name": "守卫",
+    "camp": "好人",
+    "category": "神职",
+    "description": "夜晚守护一名玩家以避免被杀。",
+    "implemented": true,
+    "tags": [
+      "夜晚行动",
+      "保护"
+    ]
+  },
+  {
+    "id": "hunter",
+    "name": "猎人",
+    "camp": "好人",
+    "category": "神职",
+    "description": "出局时可开枪带走一名玩家。",
+    "implemented": true,
+    "tags": [
+      "被动",
+      "反杀"
+    ]
+  },
+  {
+    "id": "idiot",
+    "name": "白痴",
+    "camp": "好人",
+    "category": "神职",
+    "description": "被投出局时可翻牌免死，但失去投票权。",
+    "implemented": false,
+    "tags": [
+      "被动",
+      "保命"
+    ]
+  },
+  {
+    "id": "knight",
+    "name": "骑士",
+    "camp": "好人",
+    "category": "神职",
+    "description": "白天可决斗一名玩家，失败可能自爆。",
+    "implemented": false,
+    "tags": [
+      "白天行动",
+      "决斗"
+    ]
+  },
+  {
+    "id": "wolf_king",
+    "name": "白狼王",
+    "camp": "狼人",
+    "category": "狼人",
+    "description": "白天可自爆并带走一名玩家；非自爆出局时不触发带人。",
+    "implemented": false,
+    "tags": [
+      "狼人",
+      "自爆带人"
+    ],
+    "wolfPack": {
+      "canSeeWolfChat": true
+    }
+  },
+  {
+    "id": "wolf_beauty",
+    "name": "狼美人",
+    "camp": "狼人",
+    "category": "狼人",
+    "description": "夜晚参与狼刀后可魅惑一名玩家，出局时可触发殉情效果。",
+    "implemented": false,
+    "tags": [
+      "狼人",
+      "魅惑",
+      "殉情"
+    ],
+    "wolfPack": {
+      "canSeeWolfChat": true
+    }
+  },
+  {
+    "id": "mechanical_wolf",
+    "name": "机械狼",
+    "camp": "狼人",
+    "category": "狼人",
+    "description": "与普通狼人互不相认，可学习一名玩家身份并在次夜起使用对应技能。",
+    "implemented": false,
+    "tags": [
+      "狼人",
+      "模仿",
+      "不见面"
+    ],
+    "wolfPack": {
+      "canSeeWolfChat": false
+    }
+  },
+  {
+    "id": "psychic",
+    "name": "通灵师",
+    "camp": "好人",
+    "category": "神职",
+    "description": "夜晚可查验一名其他玩家的具体身份，且不可重复查验同一目标。",
+    "implemented": false,
+    "tags": [
+      "夜晚行动",
+      "情报",
+      "身份查验"
+    ]
+  },
+  {
+    "id": "gravekeeper",
+    "name": "守墓人",
+    "camp": "好人",
+    "category": "神职",
+    "description": "每天白天放逐结算后可得知当日被放逐玩家的真实身份。",
+    "implemented": false,
+    "tags": [
+      "情报",
+      "白天结算"
+    ]
+  },
+  {
+    "id": "gargoyle",
+    "name": "石像鬼",
+    "camp": "狼人",
+    "category": "狼人",
+    "description": "与小狼互不相认，每晚可查验玩家具体身份；小狼全灭后可夜间刀人。",
+    "implemented": false,
+    "tags": [
+      "狼人",
+      "情报",
+      "不见面"
+    ],
+    "wolfPack": {
+      "canSeeWolfChat": false
+    }
+  },
+  {
+    "id": "awakened_hidden_wolf",
+    "name": "觉醒隐狼",
+    "camp": "狼人",
+    "category": "狼人",
+    "description": "不见狼不进狼聊，可在任意夜晚一次性模仿一名玩家并从次夜起使用对应技能。",
+    "implemented": false,
+    "tags": [
+      "狼人",
+      "潜伏",
+      "模仿",
+      "不见面"
+    ],
+    "wolfPack": {
+      "canSeeWolfChat": false
+    }
+  },
+  {
+    "id": "mirror_girl",
+    "name": "魔镜少女",
+    "camp": "好人",
+    "category": "神职",
+    "description": "夜晚可查验一名其他玩家的具体身份，且不可重复查验同一目标。",
+    "implemented": false,
+    "tags": [
+      "夜晚行动",
+      "情报"
+    ]
+  },
+  {
+    "id": "dancer",
+    "name": "舞者",
+    "camp": "好人",
+    "category": "神职",
+    "description": "第二夜起每晚选择三人共舞，按舞池阵营结算生死；舞者参与共舞可使舞池三人免疫狼刀。",
+    "implemented": false,
+    "tags": [
+      "夜晚行动",
+      "舞池",
+      "结算"
+    ]
+  },
+  {
+    "id": "mask",
+    "name": "假面",
+    "camp": "狼人",
+    "category": "狼人",
+    "description": "不入狼队，可通过面具改变目标在当夜舞池中的阵营判定，且三狼出局后可带刀。",
+    "implemented": false,
+    "tags": [
+      "狼人",
+      "舞池干预",
+      "不见面"
+    ],
+    "wolfPack": {
+      "canSeeWolfChat": false
+    }
+  },
+  {
+    "id": "wild_child",
+    "name": "野孩子（混血儿）",
+    "camp": "好人",
+    "category": "村民",
+    "description": "首夜选择一名榜样并绑定其胜利条件，不进狼聊不参与狼刀，且投票不能投给榜样。",
+    "implemented": false,
+    "tags": [
+      "开局",
+      "混血",
+      "绑定胜利",
+      "投票限制"
+    ]
+  },
+  {
+    "id": "miracle_merchant",
+    "name": "奇迹商人",
+    "camp": "好人",
+    "category": "神职",
+    "description": "每局可交易一次能力给他人，若目标为狼人则交易失败且商人次日出局。",
+    "implemented": false,
+    "tags": [
+      "支援",
+      "一次性"
+    ]
+  }
+]

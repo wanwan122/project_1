@@ -1,0 +1,43 @@
+# 依赖
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# 测试
+/coverage
+
+# Next.js
+/.next/
+/out/
+
+# 生产构建
+/build
+
+# 杂项
+.DS_Store
+*.pem
+
+# 调试日志
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# 环境变量文件（需要时可自行提交）
+.env*
+config/models.yaml
+data/games/
+data/memory/
+data/rooms.jsonl
+
+# Vercel
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
